@@ -1,0 +1,19 @@
+{
+  "name": "callsignal",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "scripts"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "test": "node scripts/test-runner.js",
+    "smoke": "node scripts/dist/smoke.js",
+    "start": "node apps/web/dist/index.js",
+    "hygiene": "node scripts/dist/check-repo-hygiene.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

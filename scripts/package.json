@@ -1,0 +1,10 @@
+{
+  "name": "callsignal-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/check-repo-hygiene.js",
+  "types": "dist/check-repo-hygiene.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

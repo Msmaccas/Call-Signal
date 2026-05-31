@@ -1,0 +1,19 @@
+version: '3'
+services:
+  app:
+    build: .
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - PORT=3000
+      - FIXTURE_DIR=fixtures/raw
+      - PRIOR_DIR=fixtures/raw
+      - PEER_DIR=fixtures/raw
+  worker:
+    build: .
+    command: node dist/packages/worker/index.js
+    environment:
+      - FIXTURE_DIR=fixtures/raw
+      - PRIOR_DIR=fixtures/raw
+      - PEER_DIR=fixtures/raw
+      - WORKER_INTERVAL=60000

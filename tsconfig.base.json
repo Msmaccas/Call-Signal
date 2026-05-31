@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "declarationMap": true
+    ,
+    // Resolve workspace packages via '@callsignal/*' paths.  This allows TypeScript
+    // to locate source files for each package during compilation.  At runtime
+    // these imports resolve via npm's workspace symlinks in node_modules.
+    "baseUrl": ".",
+    "paths": {
+      "@callsignal/core": ["packages/core/src"],
+      "@callsignal/data": ["packages/data/src"],
+      "@callsignal/providers": ["packages/providers/src"],
+      "@callsignal/agents": ["packages/agents/src"],
+      "@callsignal/workflows": ["packages/workflows/src"],
+      "@callsignal/reports": ["packages/reports/src"],
+      "@callsignal/server": ["packages/server/src"],
+      "@callsignal/worker": ["packages/worker/src"]
+    }
+  }
+}
